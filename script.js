@@ -1,16 +1,17 @@
-let parent = document.getElementById('parent')
-let button = document.getElementById('child')
+let p1 = new Promise((resolve,reject)=>{
+    let age = 20
+    if(age>=18){
+        resolve('You are eligible to vote')
+    }
+    else{
+        reject('You cant vote')
+    }
+})
 
-button.addEventListener("click", function (e) {
-    console.log("Handler 1");
-
-    e.stopImmediatePropagation();
-});
-
-button.addEventListener("click", function () {
-    console.log("Handler 2");
-});
-
-parent.addEventListener("click", function () {
-    console.log("Parent");
-});
+console.log(p1)
+p1
+    .then((result)=>console.log(result))
+    .catch((result)=>console.log(result))
+    .finally(()=>{
+        console.log('YESSSSSSSSSsss')
+    })

@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    height: 75px;
+    padding: 0px 40px;
+    background-color: beige;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}

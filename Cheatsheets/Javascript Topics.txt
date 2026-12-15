@@ -1,0 +1,326 @@
+1. Introduction
+---------------
+    Javscript Definition
+    History
+    Features
+    Modern Javascript
+    ES6 Features
+    Working of Javascript
+
+2. Printing Statments
+---------------------
+    console.log()
+    document.write()
+    document.writeln()
+    console.table()
+    alert()
+    confirm()
+    prompt()
+
+3. Variable
+-----------
+    var 
+    let 
+    const
+
+    Hoisting
+        Function Hoisting
+        Variable Hoisting
+            with var 
+            with let and const 
+        TDZ
+
+4. Tokens
+----------
+    Keywords
+    Identifiers
+        Variable Naming Conventions
+    Data Types/Literals
+        Primitive
+            number
+                NaN and Infinity
+            string
+                Methods
+                    .length
+                    .charAt()
+                    .includes()
+                    .startsWith()
+                    .toUpperCase()
+                    .toLowerCase()
+                    .trim()
+                    .trimStart()
+                    .trimEnd()
+                    .repeat()
+                    .replace()
+                    .replaceAll()
+            boolean
+            undefined
+            null
+            BigInt
+            Symbol
+
+        Non Primitive
+            Object
+                Terminologies 
+                    Object
+                    Property
+                    Key
+                    Value 
+                    Method
+                Ways of Creating Object 
+                    By Object Literal
+                    By Using new Object() constructor 
+                    By Using constructor Function
+                        .this 
+                Accessing Object Properties 
+                    Dot Notation
+                    Bracket Notation
+                Modifying Object and Properties
+                    Adding Property
+                    Updating Property
+                    Deleting Property
+                    Accessing Nested Properties
+                        Optional Chaining (?.)
+                Iterating Over Objects 
+                    for..in loop 
+                    Object.values(obj)
+                    Object.keys(obj)
+                    Object.entries(obj)
+                    Object.seal(obj)
+                    Object.isSealed(obj)
+                    Object.freeze(obj)
+                    Object.isFrozen(obj)
+                    Object.assign()
+                Array of Objects
+                
+
+            Derived Object
+                Arrays 
+                    Index of Array 
+                    Ways of declaring Array 
+                        Array by Literal
+                        Array using new Array() constructor
+                        Array by size()
+                    Array Methods
+                        .push()
+                        .pop()
+                        .unshift()
+                        .shift()
+                        .slice()
+                        .splice()
+                            Adding element to the Array 
+                            Deleting Array elements
+                            Replacing Array elements
+                        .indexOf()
+                        .includes()
+                        .sort()
+                        .reverse()
+                        .concat()
+                        .join()
+                    Array Iteration Methods
+                        .filter()
+                        .map()
+                        .forEach()
+                        .some()
+                        .every()
+                        .reduce()
+                        .reduceRight()
+
+                Functions
+                    Advantages of Functions 
+                    Parameters and Arguments 
+                    Default Parameters 
+                    Types of Functions
+                        Named Function 
+                        Anonymous Function
+                        First Class Function
+                        Arrow Function
+                        Nested Function
+                        Callback Function
+                        Higher Order Function
+
+                    Scopes 
+                        Global Scope
+                        Local Scope
+                            Function Scope 
+                            Block Scope
+                        #Imp concepts
+                        Lexical Scope
+                        Scope Chain 
+                        Closures 
+
+                Date 
+                    creating date object using new Date() constructor
+                    Methods
+                        .getDate()
+                        .getDay()
+                        .getFullYear()
+                        .getHours()
+                        .getMilliSeconds()
+                        .getMinutes()
+                        .getSeconds()
+                        .getMonth()
+
+    Operators
+        Arithmetic Operators 
+        Assignment Operators 
+        Comparison Operators
+            == Vs === and != Vs !==
+        Logical Operators
+        Bitwise Operators
+        String Operators
+        Special Operators
+            Ternary Operator
+            Nullish Coalescing Operator
+            Optional Chaining 
+            typeof
+
+    Punctuations
+        ; , { } ( )
+
+Control Statments
+===================
+    Condtional Statments
+        if 
+        if-else 
+        if-else-if ladder 
+        nested if 
+        switch Statments
+        Ternary Operator
+
+    Looping Statments
+        for loop 
+        while loop 
+        do-while loop 
+        for..in loop 
+        for..of loop 
+
+    Jumping Statments
+        break
+        continue 
+
+    Falsy Values
+    Truthy Values 
+
+DOM
+========
+    Definition
+    DOM Tree 
+    DOM Methods to target HTML elements
+        document.getElementByID()
+        document.getElementsByClassName()
+        document.getElementsByTagName()
+        document.querySelector()
+        document.querySelectorAll()
+    HTML Collection VS NodeList 
+    Modifying Content in HTML element
+        .innerHTML
+        .textContent
+    Styling
+        .style.property = 'value'
+    Attributes 
+        Setting value of Attributes
+            element.property = 'value'
+            element.setAttribute('property','value')
+        To get the value of Attributes
+            element.property
+            element.getAttribute('AttributeName')
+        To remove the Attribute
+            element.removeAttribute('AttributeName')
+        Create HTML element
+        Inserting element
+            .appendChild()
+            .append()
+            .prepend()
+        classList Methods
+            .add(class1,class2)
+            .remove(class1,class2)
+            .replace(oldClass,newClass)
+            .contains(className)
+            .toggle(className)
+
+Events 
+========
+    Event Handler 
+    Ways to Handle Event 
+        Traditional Events 
+        Modern Events
+    Event Object
+        event.preventDefault()
+        event.stopPropagation()
+        event.stopImmediatePropagation()
+    Types of Events 
+        Mouse Events 
+            click 
+            dblclick
+            mouseover
+            mouseout
+            mousemove
+            mouseenter/mouseleave
+        Keyboard Events 
+            keydown
+            keyup
+            keypress
+        Scroll Events
+            window.scrollY
+            window.scrollX
+        Play & Pause Events
+            play 
+            pause
+        Form Events 
+            submit
+            focus 
+            blur 
+            input 
+            change 
+    Event Propagation 
+        Capturing Phase 
+        Target Phase 
+        Bubbling Phase 
+    Event Delegation
+
+
+Asynchronous Programming 
+=========================
+    Callback Hell 
+    Promises 
+        resolve 
+        reject
+        .then()
+        .catch()
+        .finally()
+    async/await
+
+
+Fetch API 
+============
+
+Local Storage 
+=============
+localStorage.setItem()
+localStorage.getItem()
+localStorage.removeItem()
+localStorage.clear()
+
+Exception Handling 
+===================
+try
+catch 
+finally 
+throw
+
+
+
+Miscelleneous
+    Math
+        Math.round()
+        Math.floor()
+        Math.ceil()
+        Math.trunc()
+        Math.sqrt()
+    BOM 
+        document
+        location.href
+        screen 
+        navigator 
+        localStorage 

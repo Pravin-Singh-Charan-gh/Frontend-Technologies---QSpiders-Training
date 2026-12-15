@@ -1,0 +1,237 @@
+CSS
+1. Basics
+=========
+    Definition
+    Founder and history : Håkon Wium Lie 
+    versions (version1:1996, 2:98, 2.1:2011, 3:2011)
+    CSS Syntax 
+    3 ways to apply CSS
+
+2. Selectors
+=============
+    Definition
+    Syntax
+    5 Types
+    (A) Simple Selector
+        (i)     Universal Selector (*)
+        (ii)    Tagname or element Selector
+        (iii)   ID Selector (#)
+        (iv)    Class Selector (.)
+        (v)     Grouping Selector (,)
+
+    (B) Combinator Selectors
+        (i)     Descendant Selector (' ')
+        (ii)    Child Selector (>)
+        (iii)   Adjacent Sibling Selector (+)
+        (iv)    General Sibling Selector (~)
+
+    (C) Pseudo Element Selector (::)
+        (i)     ::before  =>content is mendotary
+        (ii)    ::after  =>content is mendotary
+        (iii)   ::first-letter
+        (iv)    ::first-line
+        (v)     ::select
+        (vi)    ::marker
+
+    (D) Pseudo Class Selector(:)
+        (a) Dynamic Pseudo Class Selector
+            (i)     :hover
+            (ii)    :active
+            (iii)   :focus
+        (b) Structural Pseudo Class Selector
+            (i)     :first-child : applies only if this is first child of its parent
+            (ii)    :last-child  : applies only if this is last child of its parent
+            (iii)   :nth-child() 
+            (iv)    :first-of-type
+            (v)     :last-of-type
+            (vi)    :nth-of-type()
+
+    (E) Attribute Selector []
+        (i) Attribute without value Selector [Attribute]
+        (ii) Attribute with value Selector [Attribute=value]
+
+3. BOX MODEL
+============
+    -> Definition
+    (A) Margin
+    (B) Border
+    (C) Padding
+    (D) content
+    -> TRBL shorthand
+
+4. Font and Text Properties
+============================
+    (A) Font Properties
+        (i) font-family : google fonts, common fonts 
+        (ii) font-size : px, rem, em, %
+        (iii) font-weight : 100 to 900
+        (iv) font-style : italic and normal
+
+    (B) Text Properties
+        (i) line-height  : 16px, 1.5 (1.5 times of font size)
+        (ii) color : color_name, hexadecimal-color-code(#ffffff), rgb(), hsl()
+        (iii) text-align : left, right, center, justify
+        (iv) text-decoration : none, undeline,overline, line-through
+        (v) text-transform : none, uppercase, lowercase, capitalize
+        (vi) text-indent
+        (vii) letter-spacing
+        (viii) word-spacing
+        (ix) text-shadow : text-shadow: offset-x offset-y blur-radius color;
+
+5. Positions
+============
+    -> Definition
+    (i) static
+    (ii) relative
+    (iii) absolute : parent should be postioned non-static 
+    (iv) fixed : fixed according to viewport
+    (v) sticky
+    => fixed VS Sticky 
+
+    => z-index
+
+6. Display 
+==========
+    (i) none 
+    (ii) inline 
+    (iii) block
+    (iv) inline-block
+    (v) flex
+    (vi) grid
+ 
+7. Flexbox
+==========
+    Definition
+    Container and Items
+
+    Properties:
+    (i) display:flex (mandatory)
+    (ii) flex-direction : row,column, row-reverse, column-reverse
+    (iii) align-items : center, flex-start, flex-end, 
+    (iv) justify-content : flex-start,flex-end, center, space-between, space-around, space-evenly
+    (v) align-content : flex-start,flex-end, center, space-between, space-around, space-evenly. Use it when flex-wrap:wrap
+    (vi) flex-wrap: wrap, no-wrap, wrap-reverse
+    (vii) flex-flow : shorthand for flex-direction and flex-wrap . eg flex-flow: row wrap 
+    (viii) flex-grow
+    (ix) flex-shrink
+    (x) flex-basis
+    (xi) flex : shortand for flex-grow, flex-shrink and flex-basis. eg flex : 1 1 200px;
+    (xii) align-self
+
+
+8. Background Properties
+=========================
+    (i) Background-color : color_name, hexavalue, rgb, rgba, hsl, hsla, transparent
+    (ii) 
+    (iii) background-image: url, linear-gradient(), radial-gradient, connic-gradient 
+    (iv) background-postion : center, top, left, bottom, right 
+    (iv) background-size : cover, contain, auto
+    (v) background-repeat : repeat,no-repeat, repeat-x, repeat-y
+    (v) background
+
+
+
+9. BOX effect Properties
+========================
+    (A) Border-style
+        (a) Flat and Solid Style 
+            (i) solid 
+            (ii) dashed
+            (iii) dotted
+            (iv)  double
+        (b) 3D & Shaded Styles
+            (i) groove
+            (ii) ridge
+            (iii) inset
+            (iv) Outset
+        (c) Invisible Styles
+            (i) none
+            (ii) hidden
+    
+    (B) Border radius
+        % and px
+
+    (C) Border shorthand : border-width border-style color 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+N. Units in CSS
+===============    
+    (A) Absolute Units
+        (i) px : The only absolute unit commonly used for digital displays. It represents a device-relative point of light (roughly 1/96th of an inch).
+        (ii) pt (Points) & pc (Picas): Standard typographic printing units. 1pt = 1/72nd of an inch; 1pc = 12pt. 
+        (iii) cm (Centimeters) & mm (Millimeters): Standard physical measurement units used for print stylesheets. 
+        (iv) in (Inches): Maps directly to physical inches (1in = 96px). 
+
+    (B) Relative Units (Highly used in responsive design)
+        (a) Font Relative Units
+            (i) em : Relative to the font size of the parent element when sizing components.
+            (ii) rem :  Short for "Root EM". It is relative exclusively to the font size of the root element (<html>). This prevents cascading compounding issues common with em.
+            (iii) ch :  Relative to the width of the "0" (zero) character of the element's current font. Excellent for limiting text line lengths for optimal readability.
+
+        (b) Viewport Relative Units
+            (i) vw : Viewport Width. 1vw equals 1% of the total width of the browser window.
+            (ii) vh :Viewport Height. 1vh equals 1% of the total height of the browser window.
+            (iii) vmin : Relative to 1% of the smaller dimension between the viewport's width and height.
+            (iv) vmax : 1% of the larger dimension between the viewport's width and height.
+        
+    1rem = 16px (by default html font-size is 16px)
+
+
+N+1. Specificity
+=================
+Priority Level	    Selector Type   	                                        Example 	                    Specificity Score
+1. Highest      	Inline Styles (Applied directly inside the HTML element)	style="color: red;"	            (1, 0, 0, 0) *
+2. High	            ID Selectors	                                            #header	                        (0, 1, 0, 0)
+3. Medium	        Classes, Attributes, and Pseudo-classes	                    .nav, [type="text"], :hover	    (0, 0, 1, 0)
+4. Low	            Elements and Pseudo-elements	                            div, p, ::before	            (0, 0, 0, 1)
+5. None	            Universal Selector & Combinators	                        *, >, +	                        (0, 0, 0, 0)
+
+Crucial Tie-Breaker Rules
+• The Cascade (Order of Appearance): If two matching rules have the exact same specificity score, the last rule written in the CSS is the one that gets applied.
+• Direct Target vs. Inheritance: A rule that directly targets an element will always beat a style that the element simply inherits from its parent (like text color cascading down from the <body> tag).
+• The !important Exception: While technically not a part of specificity, appending !important to a CSS value forces it to override all standard specificity rules, including inline styles. Overusing !important is widely considered bad practice because it breaks the natural flow of the cascade and makes debugging highly difficult
+
+
+N+2. Colors 
+===========
+Standard sRGB Formats
+---------------------
+keyword
+hexadecimal(6)
+hexadecimal(3)
+rgb
+rgba
+hsl
+hsla
+
+Special & Dynamic Keywords
+--------------------------
+currentColor
+transparent
+Canvas, CanvasText, ButtonFace 

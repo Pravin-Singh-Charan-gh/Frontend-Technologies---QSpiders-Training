@@ -23,12 +23,14 @@
     let 
     const
 
+    Window Object and name variable
     Hoisting
         Function Hoisting
         Variable Hoisting
             with var 
             with let and const 
         TDZ
+
 
 4. Tokens
 ----------
@@ -40,6 +42,7 @@
             number
                 NaN and Infinity
             string
+                Template Literals
                 Methods
                     .length
                     .charAt()
@@ -83,6 +86,7 @@
                         Optional Chaining (?.)
                 Iterating Over Objects 
                     for..in loop 
+                Built in object Methods
                     Object.values(obj)
                     Object.keys(obj)
                     Object.entries(obj)
@@ -92,6 +96,7 @@
                     Object.isFrozen(obj)
                     Object.assign()
                 Array of Objects
+                call(), apply() and bind()
                 
 
             Derived Object
@@ -290,6 +295,11 @@ Asynchronous Programming
         .catch()
         .finally()
     async/await
+    Time Methods 
+        setTimeout()
+        setTimeInterval()
+        clearTimeout()
+        clearInterval()
 
 
 Fetch API 
@@ -323,4 +333,4 @@ Miscelleneous
         location.href
         screen 
         navigator 
-        localStorage 
+        localStorage
